@@ -1,3 +1,16 @@
 # Node Express - Tutorial
 
 This wiki is part of tutorial about Express, which is a light weight unoppinionated framework of NodeJS.
+___
+
+## Chapters
+
+This self-learning course is constructed in such a way that you can go to previous commits. Where each such commit is focused on a particular concept.
+
+```bash
+git checkout <commit-id>/<tag-name>
+```
+
+| **Chapter**      | **Description**                                                         | **Tag Name**  |
+|:-----------------|:------------------------------------------------------------------------|:--------------|
+|**Chapter 1**     |Starting with express, route params, query strings                       |chapter-1      |
