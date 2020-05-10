@@ -14,3 +14,4 @@ git checkout <commit-id>/<tag-name>
 | **Chapter**      | **Description**                                                         | **Tag Name**  |
 |:-----------------|:------------------------------------------------------------------------|:--------------|
 |**Chapter 1**     |Starting with express, route params, query strings                       |chapter-1      |
+|**Chapter 2**     |Serve static files using express                                         |chapter-2      |
