@@ -11,6 +11,7 @@ ___
 - Notes
   - Starting with express
   - Serving static files
+  - POST using express
 
 ___
 
@@ -23,7 +24,9 @@ ___
 
 - **Middleware functions:**
   
-  -
+  - `app.use()` is a way to use middleware functions.
+  - `express.static(rootPath)` is necessary to work with sending files.
+  - `bodyParser.urlencoded({config})` another important one to work with forms and posting data. 
 
 ___
 
@@ -36,6 +39,9 @@ ___
 - **Serving static files:**
 
   - `app.use()` used to mount specified middleware function(s) at specified path.
+  - Setting up static path is must while using `res.sendFile()` method.
 
+- **POST using express:**
 
+  - `body-parser` module is important for parsing POST like situation. 
 ___
