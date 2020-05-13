@@ -14,5 +14,6 @@ ___
 
 - External
   - body-parser
+  - joi
   
 ___

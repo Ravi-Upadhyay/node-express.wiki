@@ -26,7 +26,7 @@ ___
   
   - `app.use()` is a way to use middleware functions.
   - `express.static(rootPath)` is necessary to work with sending files.
-  - `bodyParser.urlencoded({config})` another important one to work with forms and posting data. 
+  - `bodyParser.urlencoded({config})` another important one to work with forms and posting data.
 
 ___
 
@@ -44,4 +44,11 @@ ___
 - **POST using express:**
 
   - `body-parser` module is important for parsing POST like situation.
+
+- **Validation using joi**
+
+  - `joi` is a external module which can be used to validate the incoming data.
+  - `joi` let's you create a `schema/blue print` of the data you are expecting and then you can compare it with incoming data.
+
+
 ___
