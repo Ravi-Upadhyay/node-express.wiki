@@ -43,5 +43,5 @@ ___
 
 - **POST using express:**
 
-  - `body-parser` module is important for parsing POST like situation. 
+  - `body-parser` module is important for parsing POST like situation.
 ___
