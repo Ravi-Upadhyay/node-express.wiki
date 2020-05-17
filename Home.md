@@ -19,3 +19,4 @@ git checkout <commit-id>/<tag-name>
 |**Chapter 3-A**   |POST data using express - JSON                                           |chapter-3-A    |
 |**Chapter 4**     |Data Validation using Joi                                                |chapter-4      |
 |**Chapter 4-A**   |Data Validation using Joi - Arrays and Objects                           |chapter-4-A    |
+|**Chapter 5**     |Dynamic templating using EJS                                             |chapter-5      |

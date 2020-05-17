@@ -12,6 +12,8 @@ ___
   - Starting with express
   - Serving static files
   - POST using express
+  - Validation using Joi
+  - Dynamic templating using EJS
 
 ___
 
@@ -50,5 +52,13 @@ ___
   - `joi` is a external module which can be used to validate the incoming data.
   - `joi` let's you create a `schema/blue print` of the data you are expecting and then you can compare it with incoming data.
 
+- **Dynamic templating using EJS**
+
+  - To work with dyamic templates/views first we need to set the view engine `app.set('view engine', 'ejs')`.
+  - To send response use `res.render('view-file-name', dataObject-to-send-to-view)`
+  - Please note we do need to provide the complete path of view to the render function. Express automatically looks into views directory is your application folder.
+  - For dynamic views `file-name.ejs` can be created. which can have expressions and dynamic html content
+    - Expressions can be written as: `<% if(data.loggedIn) { %>`. This is expression and will not be send to output.
+    - HTML content as: `<h3> You are logged in as: <%= data.userName %> </h3>`. This will be sent as output. Starting with `<%=`.
 
 ___
