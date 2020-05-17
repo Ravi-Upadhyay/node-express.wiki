@@ -14,6 +14,7 @@ ___
   - POST using express
   - Validation using Joi
   - Dynamic templating using EJS
+  - What is middleware
 
 ___
 
@@ -60,5 +61,13 @@ ___
   - For dynamic views `file-name.ejs` can be created. which can have expressions and dynamic html content
     - Expressions can be written as: `<% if(data.loggedIn) { %>`. This is expression and will not be send to output.
     - HTML content as: `<h3> You are logged in as: <%= data.userName %> </h3>`. This will be sent as output. Starting with `<%=`.
+
+- **What is middleware**
+
+  - Middleware is something which sits between user request and server itself
+  - `app.use(middlewareFunction)` can be used to register a particular middlewareFunction, One can write their own middleware function.
+  - middlewareFunction always takes three arguments `middlewareFunciton(req, res, next)` and `next` is a callback function which must be called within the body of middlewareFunction. This will inform express that work has been done with particular request. As it is asynchronous.
+  - Middleware can be used for specific routes `app.use('/route', middlewareFunction)`
+  - Middleware can be used to modify requests or perform any operations over them before it reaches to server.
 
 ___
